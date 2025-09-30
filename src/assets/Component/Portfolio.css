@@ -1,0 +1,241 @@
+/* Portfolio.css */
+
+.portfolio-showcase {
+  padding: 60px 0;
+  background-color: #0d0d1e; /* Dark background */
+  color: #e0e0e0; /* Light text */
+  text-align: center;
+  
+}
+
+.portfolio-showcase .container {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 20px;
+  
+}
+
+.portfolio-showcase h1 {
+  font-size: 2.8em;
+  margin-bottom: 15px;
+  color: #fff;
+}
+
+.portfolio-showcase p {
+  font-size: 1.1em;
+  margin-bottom: 40px;
+  line-height: 1.6;
+  color: #bbb;
+}
+
+.tabs {
+  display: flex;
+  justify-content: center;
+  margin-bottom: 40px;
+  background-color: #24243e;
+  border-radius: 10px;
+  padding: 5px;
+}
+
+.tabs button {
+  background: none;
+  border: none;
+  color: #e0e0e0;
+  padding: 12px 25px;
+  font-size: 1.1em;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  border-radius: 8px;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.tabs button:hover {
+  background-color: #3b3b5e;
+}
+
+.tabs button.active {
+  background-color: #6a0572; /* A vibrant purple for active tab */
+  color: #fff;
+  font-weight: bold;
+}
+
+.tabs button i {
+  font-size: 1.2em;
+}
+
+.tab-content {
+  margin-top: 30px;
+}
+
+/* Projects Grid */
+.projects-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+  gap: 30px;
+}
+
+.project-card {
+  background-color: #24243e;
+  border-radius: 10px;
+  overflow: hidden;
+  text-align: left;
+  box-shadow: 0 5px 15px rgba(0, 0, 0, 0.2);
+  transition: transform 0.3s ease;
+  padding-bottom: 20px;
+}
+
+.project-card:hover {
+  transform: translateY(-5px);
+}
+
+.project-image {
+  width: 100%;
+  height: 200px; /* Adjust as needed */
+  object-fit: cover;
+  border-bottom: 1px solid #3b3b5e;
+}
+
+.project-card h3 {
+  font-size: 1.6em;
+  margin: 20px 20px 10px;
+  color: #fff;
+}
+
+.project-card p {
+  font-size: 0.95em;
+  margin: 0 20px 20px;
+  color: #bbb;
+  line-height: 1.5;
+}
+
+.project-links {
+  display: flex;
+  justify-content: space-around;
+  padding: 0 20px;
+}
+
+.project-links .btn {
+  display: inline-block;
+  background-color: #6a0572;
+  color: #fff;
+  padding: 10px 20px;
+  border-radius: 5px;
+  text-decoration: none;
+  font-weight: bold;
+  transition: background-color 0.3s ease;
+}
+
+.project-links .btn:hover {
+  background-color: #8c0693;
+}
+
+/* Certificates Grid */
+.certificates-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+  gap: 30px;
+}
+
+.certificate-card {
+  background-color: #24243e;
+  border-radius: 10px;
+  overflow: hidden;
+  box-shadow: 0 5px 15px rgba(0, 0, 0, 0.2);
+  transition: transform 0.3s ease;
+}
+
+.certificate-card:hover {
+  transform: translateY(-5px);
+}
+
+.certificate-image {
+  width: 100%;
+  height: 250px; /* Adjust as needed */
+  object-fit: contain; /* Use 'contain' to ensure full certificate is visible */
+  background-color: #fff; /* White background for certificates */
+  padding: 15px;
+  border-radius: 10px;
+}
+
+/* Tech Stack Grid */
+/* Portfolio.css (add or modify these) */
+
+/* ... (previous CSS rules) ... */
+
+.tech-icon-fa { /* New class for Font Awesome icons */
+  font-size: 60px; /* Adjust size as needed */
+  color: #fff; /* Color for the icons */
+  margin-bottom: 10px;
+}
+
+/* Ensure the old .tech-icon for img tags is removed or adjusted if you keep any image-based icons */
+/* .tech-icon {
+  width: 60px;
+  height: 60px;
+  object-fit: contain;
+  margin-bottom: 10px;
+} */
+
+.tech-stack-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(120px, 1fr));
+  gap: 20px;
+}
+
+.tech-item {
+  background-color: #24243e;
+  border-radius: 10px;
+  padding: 20px;
+  box-shadow: 0 5px 15px rgba(0, 0, 0, 0.2);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  transition: transform 0.3s ease;
+}
+
+.tech-item:hover {
+  transform: translateY(-5px);
+}
+
+.tech-icon {
+  width: 60px; /* Adjust icon size */
+  height: 60px;
+  object-fit: contain;
+  margin-bottom: 10px;
+}
+
+.tech-item span {
+  font-size: 1em;
+  font-weight: bold;
+  color: #fff;
+}
+
+/* Responsive adjustments */
+@media (max-width: 768px) {
+  .portfolio-showcase h1 {
+    font-size: 2em;
+  }
+  .tabs button {
+    padding: 10px 15px;
+    font-size: 1em;
+  }
+  .projects-grid, .certificates-grid, .tech-stack-grid {
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  }
+}
+
+@media (max-width: 480px) {
+  .tabs {
+    flex-direction: column;
+  }
+  .tabs button {
+    width: 100%;
+    margin-bottom: 5px;
+  }
+  .projects-grid, .certificates-grid, .tech-stack-grid {
+    grid-template-columns: 1fr;
+  }
+}
