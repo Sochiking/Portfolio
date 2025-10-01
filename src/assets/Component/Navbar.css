@@ -1,0 +1,44 @@
+
+.navbar {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 92%;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 1.5rem 4rem;
+  background: rgba(13, 13, 30, 0.8); /* Slightly transparent background */
+  backdrop-filter: blur(10px); /* Frosted glass effect */
+  z-index: 100; /* Ensure navbar is on top */
+}
+
+.navbar-brand {
+  font-size: 1.8rem;
+  font-weight: bold;
+  color: #e0e0e0;
+}
+
+.navbar-links {
+  list-style: none;
+  display: flex;
+  gap: 2.5rem;
+  margin: 0;
+  padding: 0;
+  color: aqua;
+}
+
+.nav-link {
+  text-transform: uppercase;
+  font-weight: 500;
+  letter-spacing: 1px;
+  cursor: underline;
+  transition: color 0.3s ease-in-out; 
+  color: #914deb;
+  text-decoration: none;
+
+}
+
+.nav-link:hover {
+    color: #a0a0ff; /* Light purple on hover */ 
+}
